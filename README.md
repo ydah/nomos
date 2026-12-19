@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://ydah.github.io/nomos/"><img src="docs/logo-header.svg" width="320" alt=""></a><br>
+  <a href="https://ydah.github.io/nomos/"><img src="docs/logo-header.svg" alt="nomos header logo"></a><br>
   nomos
 </h1>
 
